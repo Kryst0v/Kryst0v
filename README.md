@@ -1,4 +1,9 @@
-## Hi there 👋
+## Heya!
+#I am Krystof, online I go by Kryst0v (and am considering changing the alias to Niriv or other)
+#I study computer science and IT
+#Interested in digital art, video games, sports/working out, books, manga, a lot of stuff really, bring up anything and chances are I am probably interested in it or am interested in talking about it!
+#Currently working on a game called 'Amaresu', a hand-drawn 2.5D movement shooter centered around countering, heavily inspired by Neon White, Risk of Rain 2 and partially Cult of the Lamb
+
 
 <!--
 **Kryst0v/Kryst0v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
