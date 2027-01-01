@@ -1,5 +1,5 @@
 # Heya!
-- I am Krystof, online I go by Kryst0v (and am considering changing the alias to Niriv or other)
+- I am Krystof, online I go by Kryst0v, though I am under the process of changing my nickname to something more original, 'Rivin'.
 - 💻 I study computer science and IT
 - 🖌️ Interested in digital art, video games, sports/working out, books, manga, a lot of stuff really, bring up anything and chances are I am probably interested in it or am interested in talking about it!
 - ⚔️ Currently working on a game called 'Amaresu', a hand-drawn 2.5D movement fighting game centered around countering set in a fantasy world. Heavily inspired by Neon White, Risk of Rain 2, Nine Sols and partially Cult of the Lamb
